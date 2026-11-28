@@ -15,10 +15,10 @@
 
 ## Accuracy flags (do NOT put these on the site until verified)
 
-7. **Parking.** The Airbnb listings claim an "assigned parking space" / "free parking space with EV charging." Building management's rule is first come, first served, one hang tag per unit, nightly towing patrol. These drafts use the building rule only. Do not repeat the assigned-space claim.
-8. **Rooftop lounge / BBQ.** The Airbnb listings claim rooftop lounge and BBQ access. Rooftop/BBQ confirmation from management was still awaited as of Nov 7, and the rooftop pool is not open. These drafts say the pool is not open and make no rooftop claim.
-9. **Fitness center at "sister building, Wesley Fillmore."** The Driftwood Airbnb listing mentions gym access at Wesley Fillmore (about a 4-minute drive). This was not in the verified audit facts and fob programming for Fillmore was still awaited. These drafts do not claim gym access.
-10. **Elevator.** Out of service since Nov 18 with no return date. These drafts say "stairs to the 3rd floor until further notice" (Coastal Blue, Driftwood) and "stairs to the 4th floor" for Miami Modern and Stone and Steel. Someone must update all property pages the day it returns.
+7. **Parking.** The Airbnb listings claim an "assigned parking space" / "free parking space with EV charging." Building management's rule is first come, first served, one hang tag per unit, nightly towing patrol. These drafts use the building rule only. Do not repeat the assigned-space claim. RESOLVED Nov 28: 1 covered parking space included per booking, first come, first served, not assigned (Cisco, Nov 28, with photo). Pages updated to say so.
+8. **Rooftop lounge / BBQ.** The Airbnb listings claim rooftop lounge and BBQ access. Rooftop/BBQ confirmation from management was still awaited as of Nov 7, and the rooftop pool is not open. These drafts say the pool is not open and make no rooftop claim. RESOLVED Nov 28: rooftop BBQ grills are available first come, first served (Cisco, Nov 28, with photos). Rooftop pool is still not open. Pages updated to list the BBQ grills and keep the pool note.
+9. **Fitness center at "sister building, Wesley Fillmore."** The Driftwood Airbnb listing mentions gym access at Wesley Fillmore (about a 4-minute drive). This was not in the verified audit facts and fob programming for Fillmore was still awaited. These drafts do not claim gym access. RESOLVED Nov 28: gym access is at the sister property The Fillmore, 16-min walk or 4-min drive, guests get in using access codes (Cisco, Nov 28, with photos). Pages updated to claim it.
+10. **Elevator.** Out of service since Nov 18 with no return date. These drafts say "stairs to the 3rd floor until further notice" (Coastal Blue, Driftwood) and "stairs to the 4th floor" for Miami Modern and Stone and Steel. Someone must update all property pages the day it returns. RESOLVED Nov 28: elevator fixed Wed Nov 25, 2026, back in service (Cisco, Nov 28). All pages updated to "Take the elevator or stairs."
 11. **Pet fee.** $30/day for 1 dog up to 35 lbs is per the Airbnb listings. The $1,000 smoking/partying fine mentioned in the Driftwood Airbnb listing text was deliberately left off the website; decide whether it belongs on the site or only in the booking flow.
 
 ## Decisions for Cisco
@@ -75,6 +75,17 @@ Page built from the 20-photo "apt 404" Drive folder (ID 1KmBRxvniAc9QIp1yL9Y-zk1
 46. **Top floor / floor.** The page says "4th floor" only, not top floor. Whether the building has only 4 floors is unverified; confirm before calling 404 top floor (401 is confirmed top floor by its listing title). The 4th-floor claim itself is per unit numbering and still to confirm.
 47. **Workspace.** The page claims a dedicated workspace; the photos show a desk with an office chair beside the kitchen island (DSC04967). Confirm the desk setup is a permanent workspace, not staging.
 48. **Stays hub wording.** The hub count went from four homes to five; hero and meta copy now say five retreats, four one-bedroom and one two-bedroom. The hub elevator line now names the 4th floor for Miami Modern, Stone and Steel, and Dune and Drift, noting Miami Modern is on the top floor. The hub "both units" line was fixed to "every unit". The index homepage JSON-LD was also updated from two stays to five (it had never been updated for 401/402).
+
+## Photo refresh (Nov 28, 2026)
+
+Cisco asked for real listing photos across the site and no duplicated photos where possible.
+- Homepage: both stock heroes replaced (Pic_5.jpg and Pic_10.jpg). Hero A now uses the Dune and Drift balcony night shot; Hero B uses the Driftwood bedroom. Homepage unit cards keep the five living-room cover shots.
+- Stays hub: unit cards now use bedroom shots (Driftwood uses its workspace shot so the bedroom is not repeated from the homepage hero). New Building Amenities section with the five amenity photos: two gym shots, two rooftop BBQ shots, one covered parking shot.
+- Portfolio: rebuilt around the five units with real photos; the generic Houses section is gone.
+- What We Do: Pic_1.jpg replaced with the Stone and Steel bedroom.
+- Amenity facts added to every unit page and the hub: rooftop BBQ grills first come, first served; gym at sister property The Fillmore, 16-min walk or 4-min drive; 1 covered parking space included per booking, first come, first served, not assigned. Rooftop pool is still not open.
+- Elevator wording fixed everywhere: elevator fixed Wed Nov 25, 2026.
+- Note: the five amenity photos (photos/amenity-*.jpg) are new binary files. They were copied into the drafts folder but push_files only handles UTF-8 text, so they must be uploaded to the stays-section branch via the GitHub web UI before the preview shows them.
 
 ## Resolved during drafting (for the record)
 
