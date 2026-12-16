@@ -128,7 +128,7 @@ Anything you want to change, you have two options.
 **Option B: Edit yourself.** Each HTML file is plain text. Open in any text editor (TextEdit on Mac works). Find the text you want to change, replace it, save. Upload to GitHub. Vercel redeploys.
 
 Common edits you might want:
-- **Phone number:** Search for `(917) 684-0026` and replace.
+- **Phone number:** Search for `(929) 822-5343` and replace.
 - **Email:** Search for `Francisco@leonhg.com` and replace.
 - **Headlines and copy:** Just find and replace text directly.
 - **Add a property to portfolio:** Duplicate one of the existing card blocks in `portfolio.html`.
